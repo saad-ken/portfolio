@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
   output: "export",
   basePath: isGhPages ? `/${repoName}` : "",
   assetPrefix: isGhPages ? `/${repoName}/` : "",
+  agentRules: false,
 };
 
 export default nextConfig;

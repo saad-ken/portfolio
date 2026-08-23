@@ -43,6 +43,10 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# next.js auto-generated agent docs (disabled via agentRules: false)
+/AGENTS.md
+/CLAUDE.md
+
 # original resume file (served copy lives in public/)
 /Saad Siddiqui Resume 2026.pdf
 /my image.jpeg
