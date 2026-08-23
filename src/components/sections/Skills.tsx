@@ -1,13 +1,13 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Boxes, Code2, Wrench, Target } from "lucide-react";
+import { Boxes, Code2, Layout, Wrench, Target } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { RevealGroup, staggerItem } from "@/components/ui/Reveal";
 import TiltCard from "@/components/ui/TiltCard";
 import { skillGroups } from "@/lib/data";
 
-const icons = [Boxes, Code2, Wrench, Target];
+const icons = [Boxes, Code2, Layout, Wrench, Target];
 
 export default function Skills() {
   return (
@@ -20,7 +20,7 @@ export default function Skills() {
           description="From framework architecture to the pipeline that runs it on every commit."
         />
 
-        <RevealGroup className="grid gap-6 sm:grid-cols-2">
+        <RevealGroup className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {skillGroups.map((group, i) => {
             const Icon = icons[i % icons.length];
             return (

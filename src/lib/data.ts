@@ -81,8 +81,13 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     title: "Languages",
-    description: "Languages I script, automate, and debug in.",
-    skills: ["JavaScript", "TypeScript", "Java"],
+    description: "Languages I script, automate, and debug in — currently deepening my Python skills.",
+    skills: ["JavaScript", "TypeScript", "Java", "Python"],
+  },
+  {
+    title: "Frontend & Web Development",
+    description: "Building the products I test, not just the tests around them.",
+    skills: ["React", "Next.js", "Tailwind CSS", "HTML5", "CSS3"],
   },
   {
     title: "Tools & DevOps",
