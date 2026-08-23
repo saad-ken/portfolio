@@ -25,6 +25,34 @@ export default function About() {
           description="A closer look at how I think about testing, automation, and shipping software people can trust."
         />
 
+        <Reveal className="mb-12 flex flex-col items-center gap-6 sm:flex-row sm:items-center sm:gap-7">
+          <div className="glow-border glass relative h-32 w-32 shrink-0 overflow-hidden rounded-3xl sm:h-36 sm:w-36">
+            <img
+              src={personal.photoUrl}
+              alt={personal.name}
+              className="h-full w-full object-cover"
+              style={{
+                objectPosition: "50% 15%",
+                filter: "saturate(0.9) contrast(1.05) brightness(0.96)",
+              }}
+            />
+            <div
+              aria-hidden
+              className="pointer-events-none absolute inset-0"
+              style={{
+                background:
+                  "radial-gradient(120% 120% at 50% 0%, transparent 50%, color-mix(in srgb, var(--background) 60%, transparent) 100%)",
+              }}
+            />
+          </div>
+          <div className="text-center sm:text-left">
+            <p className="section-label">Hey, I&apos;m Saad</p>
+            <p className="font-display mt-2 text-xl font-semibold text-foreground sm:text-2xl">
+              The person behind the test reports.
+            </p>
+          </div>
+        </Reveal>
+
         <div className="grid gap-14 md:grid-cols-5 md:gap-8">
           <Reveal className="md:col-span-3" delay={0.05}>
             <p className="text-lg leading-relaxed text-foreground/90 md:text-xl">

@@ -13,6 +13,7 @@ export const personal = {
   github: "https://github.com/saad-ken",
   linkedin: "https://www.linkedin.com/in/saad-mohammed-siddiqui-699b61414/",
   resumeUrl: "Saad-Siddiqui-Resume.pdf",
+  photoUrl: "profile.jpg",
   tagline:
     "I build automation frameworks that catch bugs before your users do — turning fragile releases into confident ones.",
   summary:
