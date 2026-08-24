@@ -75,7 +75,7 @@ export default function Navbar() {
               <span className="flex h-8 w-8 items-center justify-center rounded-full bg-accent/10 text-accent">
                 SS
               </span>
-              <span className="hidden sm:inline">Saad Siddiqui</span>
+              <span className="hidden lg:inline">Saad Siddiqui</span>
             </a>
 
             <nav className="hidden items-center gap-1 md:flex">

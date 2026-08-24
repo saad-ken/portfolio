@@ -34,10 +34,10 @@ export default function Hero() {
 
       {/* 3D canvas */}
       <div
-        className="absolute inset-y-0 right-0 z-0 hidden w-full opacity-80 sm:block sm:w-3/4 lg:w-3/5"
+        className="absolute inset-y-0 right-0 z-0 hidden w-full opacity-70 sm:block sm:w-2/3 lg:w-3/5"
         style={{
-          maskImage: "linear-gradient(to right, transparent, black 30%)",
-          WebkitMaskImage: "linear-gradient(to right, transparent, black 30%)",
+          maskImage: "linear-gradient(to right, transparent, black 42%)",
+          WebkitMaskImage: "linear-gradient(to right, transparent, black 42%)",
         }}
       >
         <HeroCanvas />
